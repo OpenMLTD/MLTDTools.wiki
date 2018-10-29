@@ -1,5 +1,20 @@
 WIP
 
+**Contents**
+
+- [Description](#description)
+- [Preface](#preface)
+- [User Interface](#user-interface)
+  - ["Tasks" Group](#tasks-group)
+  - ["Input Files" Group](#input-files-group)
+    - [Common Notations](#common-notations)
+    - [How to Select the Correct Files](#how-to-select-the-correct-files)
+  - ["Output Files" Group](#output-files-group)
+  - ["Model" Tab](#model-tab)
+  - ["Motions" Tab](#motions-tab)
+- [Applying Textures](#applying-textures)
+- [Other Notes](#other-notes)
+
 # Description
 
 MillionDance is a tool to export models, character and camera motions from MLTD to their MMD equivalents.
