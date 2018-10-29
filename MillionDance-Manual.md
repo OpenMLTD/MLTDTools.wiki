@@ -4,6 +4,17 @@ WIP
 
 MillionDance is a tool to export models, character and camera motions from MLTD to their MMD equivalents.
 
+# Preface
+
+Some abbreviations:
+
+- MMD: MikuMikuDance
+- MMM: MikuMikuMoving
+- MLTD: The iDOLM@STER Million Live: Theater Days ("the game")
+- FOV: field-of-view
+
+By reading this manual, you are assumed to have basic knowledge of MMD and related stuff.
+
 # User Interface
 
 Here are the preview images of MillionDance's user interface.
@@ -63,6 +74,13 @@ It is possible to choose the head from one costume, and the body from another. I
 - **Import physics**: Whether to convert the physics information in MLTD model to the internal physics information system in PMX. Currently it works but the result is not very accurate. If you are a skilled modeler, you should better rebuild these physics information yourself using other tools. This feature is experimental.
 
 ## "Motions" Tab
+
+- **Animation frame rate**: The frame rate of character and camera motions. These two must match otherwise there will be obvious jittering. Remember, the frame rate of ordinary VMDs is 30 fps. If you use 60 fps, you have to configure the player (MMD/MMM) yourself.
+- **Scale motions to normal VMD/MVD size**: Whether to scale the position information from Unity (~12.5x VMD/MVD) to VMD/MVD. This option should match what you select for scaling the model.
+- **Camera format**: Format of the camera motion. "VMD" is supported in both MMD and MMM and "MVD" is only supported in MMM. The difference is that MVD format supports floating point FOV and VMD only supports integer FOV. Since the camera motion must be recomputed each frame, to completely reproduce the animation in MLTD, floating point FOV support is necessary. Using "stepped" integer FOVs in VMD will make the camera motion look weird. So if you choose VMD, the FOV must fall back on a fixed integer value during the whole animation.
+  - **Fixed FOV**: The fixed FOV value used for VMD. FOVs in animations for difference songs vary so you have to do some tests to obtain the best matched value.
+- **Position**: The position of the idol. Some songs contain more than one set of character motion and facial expressions (and lip sync). Character motions of different positions are stored in different files, so it is already decided when you choose the character motion file and not affected by this option. Facial expressions for idols in all positions are packed in one file (`scrobj`), so to match the idol's body movements and facial expression, you have to select the correct position. The order in MLTD is (facing the stage): 4-2-1-3-5. If a song is for N idols (N can be 1 to 5), then the valid selections are from 1 to N.
+- **Facial expression mapping file**: The JSON file that contains the facial expression mapping information. In VMD/MVD, facial expressions are controlled in facial expression frames (vertex morph nodes). The weight of morphs are directly recorded in the frames. But in MLTD, facial expressions are premade and stored in a large table. The `scrobj` file only contains used indices of them, and the weights have to be looked up. For example, to play a standard "smile" expression, `scrobj` stores the expression index `1`, then the player search for the expression by index in the table, retrieve the weights, and apply them. Since only indices are stored, it is not possible to know what all the facial expressions are, and you have to complete it yourself. When MillionDance encounters an unknown expression index, it writes the index to the log so you can try to make that facial expression. This file can be edited using TDFacial. For the usage of TDFacial please see [its manual](../TDFacial-Manual).
 
 # Applying Textures
 
