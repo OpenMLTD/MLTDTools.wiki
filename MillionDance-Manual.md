@@ -99,6 +99,8 @@ It is possible to choose the head from one costume, and the body from another. I
 
 # Applying Textures
 
+Textures are automatically composited and exported starting from version 0.2.0. The file names are matched with material information in PMX.
+
 # Other Notes
 
 Ouput data is tested in MikuMikuMoving (MMM) but not MikuMikuDance (MMD) because the number of frames is huge. It is suggested to use MMM for enhanced performance. Also, some conversion results may fail to display only when the output is used with MMD. Maybe I'll investigate this issue some day.
