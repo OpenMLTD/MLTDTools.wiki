@@ -1,5 +1,3 @@
-WIP
-
 If you don't feel like reading all the long texts, have a look at the [Examples](#examples) section which gives you a basic idea how to use this tool.
 
 **Contents**
@@ -114,13 +112,36 @@ _Tips: You may want to read [ManifestTools' Manual](../ManifestTools-Manual) to 
 
 **Example: Convert model to PMX (to use with MLTD motions)**
 
+1. Check "Generate model". Uncheck other tasks if you don't need them.
+2. Select head and body files in the "Input Files" group.
+3. Select a save location for the generated PMX in "Output Files" group.
+4. Click "Go".
+
 **Example: Convert character motions of a song to VMD**
+
+1. Check "Generate dance motion", "Generate lip sync" and "Generate facial expressions". You can check one or more tasks and the required input files may be a little different. Uncheck other tasks if you don't need them.
+2. Select head, body, dance and facial files in the "Input Files" group.
+3. Select the corresponding idol position in "Motions" tab. You should know which position the motion is for by reading its file name.
+4. Select save locations for generated dance, lip sync and facial expression VMD files.
+5. Click "Go".
 
 **Example: Convert camera motion of a song to VMD**
 
+1. Check "Generate camera motion". Uncheck other tasks if you don't need them.
+2. Select camera file in the "Input Files" group.
+3. Depending on whether you want dynamic FOV (to look more natural as in MLTD), select "MVD" or "VMD" in "Motions" tab.
+4. Select a save location for the generated VMD/MVD in "Output Files" group.
+5. Click "Go".
+
 **Example: Convert model to PMX (to use with other MMD motions)**
 
-*TBD*
+1. Check "Generate model". Uncheck other tasks if you don't need them.
+2. Select head and body files in the "Input Files" group.
+3. Select a save location for the generated PMX in "Output Files" group.
+4. Check "Generic MMD" option in "Model" tab.
+5. Click "Go".
+
+Note: Most MMDs implement eye movements using eye bones. MLTD implements eye movements by some kind of texture morph. Therefore eye meshes in common models for MMD are larger than the eye sockets, but eye meshes of MLTD models exactly fit the sockets. Beware how the eyes look like when using the models in generic MMD motions.
 
 # Other Notes
 
