@@ -74,8 +74,10 @@ It is possible to choose the head from one costume, and the body from another. I
 ## "Output Files" Group
 
 - **Model**: The save location of the converted PMX model. Head and body are combined.
-- **Character motion**: The save location of the converted character motion (VMD).
-- **Camera motion**: The save location of the converted camera motion (VMD or MVD).
+- **Dance**: The save location of the converted character dance motion (VMD).
+- **Lip sync**: The save location of the converted lip synchronization (VMD).
+- **Facial**: The save location of the converted facial expressions (VMD).
+- **Camera**: The save location of the converted camera motion (VMD or MVD).
 
 ## "Model" Tab
 
