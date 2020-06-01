@@ -1,5 +1,7 @@
 WIP
 
+If you don't feel like reading all the long texts, have a look at the [Examples](#examples) section which gives you a basic idea how to use this tool.
+
 **Contents**
 
 - [Description](#description)
@@ -13,6 +15,7 @@ WIP
   - ["Model" Tab](#model-tab)
   - ["Motions" Tab](#motions-tab)
 - [Applying Textures](#applying-textures)
+- [Examples](#examples)
 - [Other Notes](#other-notes)
 
 # Description
@@ -100,6 +103,10 @@ It is possible to choose the head from one costume, and the body from another. I
 # Applying Textures
 
 Textures are automatically composited and exported starting from version 0.2.0. The file names are matched with material information in PMX.
+
+# Examples
+
+*TBD*
 
 # Other Notes
 
