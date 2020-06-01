@@ -110,6 +110,8 @@ Textures are automatically composited and exported starting from version 0.2.0. 
 
 # Examples
 
+_Tips: You may want to read [ManifestTools' Manual](../ManifestTools-Manual) to know how to obtain the assets._
+
 **Example: Convert model to PMX (to use with MLTD motions)**
 
 **Example: Convert character motions of a song to VMD**
