@@ -34,9 +34,9 @@ By reading this manual, you are assumed to have basic knowledge of MMD and relat
 
 Here are the preview images of MillionDance's user interface.
 
-![Side 1](https://github.com/OpenMLTD/MLTDTools/blob/master/media/images/milliondance-screenshot1.jpg)
+![Side 1](https://github.com/OpenMLTD/MLTDTools/blob/media/milliondance-1.png?raw=true)
 
-![Side 2](https://github.com/OpenMLTD/MLTDTools/blob/master/media/images/milliondance-screenshot2.jpg)
+![Side 2](https://github.com/OpenMLTD/MLTDTools/blob/media/milliondance-2.png?raw=true)
 
 ## "Tasks" Group
 
